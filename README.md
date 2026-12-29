@@ -242,7 +242,7 @@ pip install -r requirements-dev.txt
 uvicorn main:app --reload
 ```
 
-Open http://localhost:8000 and log in as `demo` / `demo1234`. Swagger UI: http://localhost:8000/docs
+Open https://task-manager-pro-2lzy.onrender.com/ and log in as `demo` / `demo1234`. Swagger UI: http://localhost:8000/docs
 
 To use PostgreSQL locally, set the connection string before starting:
 ```bash
