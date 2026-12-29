@@ -5,7 +5,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from database import init_db
-from routers import auth, projects, tasks
+from routers import auth, projects, stats, tasks
 
 BASE_DIR = Path(__file__).parent
 
@@ -20,6 +20,7 @@ init_db()  # create tables + demo account on startup
 app.include_router(auth.router)
 app.include_router(projects.router)
 app.include_router(tasks.router)
+app.include_router(stats.router)
 
 
 @app.get("/api/health")

@@ -40,6 +40,17 @@
     </aside>
 
     <div class="content">
+      <section class="card" id="statsPanel">
+        <h2>Statistics</h2>
+        <div class="stats">
+          <div class="stat"><b id="statTotal">0</b>All tasks</div>
+          <div class="stat"><b id="statTodo">0</b>To do</div>
+          <div class="stat"><b id="statInProgress">0</b>In progress</div>
+          <div class="stat"><b id="statDone">0</b>Done</div>
+          <div class="stat"><b id="statOverdue" class="overdue">0</b>Overdue</div>
+        </div>
+        <div id="projectProgress"></div>
+      </section>
 
       <section class="card">
         <h2 id="taskFormTitle">Add task</h2>
@@ -99,5 +110,6 @@
   </main>
 
   <script src="/static/app.js"></script>
+  <script src="/static/stats.js"></script>
 </body>
 </html>
